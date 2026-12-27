@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Official personal website of Rajesh Kumar — creator, learner and digital storyteller.">
+<title>Rajesh Kumar | Personal Website</title>
+<style>
+:root{--bg:#08090d;--panel:#11131b;--muted:#a7adbd;--text:#f5f7fb;--accent:#a78bfa;--line:#272a36}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#242044 0,transparent 30%),var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1080px,92%);margin:auto}
+header{display:flex;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;letter-spacing:.08em}.brand span{color:var(--accent)}
+nav{display:flex;gap:22px;font-size:14px;color:var(--muted)}nav a:hover,.link:hover{color:var(--accent)}
+.hero{padding:86px 0 70px;display:grid;grid-template-columns:1.4fr .6fr;gap:35px;align-items:center}
+.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.04;margin:14px 0 18px;letter-spacing:-.05em}
+.hero p{color:var(--muted);max-width:620px;font-size:17px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:12px 19px;border-radius:999px;border:1px solid var(--line);font-weight:700;font-size:14px}
+.primary{background:var(--accent);color:#100d1d;border-color:var(--accent)}.avatar{width:220px;height:220px;border-radius:50%;margin:auto;background:linear-gradient(145deg,#292342,#151722);border:1px solid #514779;display:grid;place-items:center;font-size:62px;font-weight:800;box-shadow:0 20px 80px #0008}
+section{padding:48px 0}.section-title{font-size:28px;margin:0 0 8px}.sub{color:var(--muted);margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:linear-gradient(160deg,#151722,#0e1017);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card h3{margin:0 0 8px}.card p{margin:0;color:var(--muted);font-size:14px}
+.pill{display:inline-block;color:var(--accent);font-size:11px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px;font-weight:800}
+.socials{display:flex;flex-wrap:wrap;gap:12px}.socials a{border:1px solid var(--line);background:var(--panel);padding:12px 17px;border-radius:12px;font-weight:650}
+.note{color:var(--muted);font-size:13px;margin-top:14px}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:720px){nav{gap:12px;font-size:12px}.hero{grid-template-columns:1fr;padding:60px 0 35px}.avatar{grid-row:1;width:150px;height:150px;font-size:44px}.grid{grid-template-columns:1fr}section{padding:34px 0}}
+@media(max-width:420px){header{align-items:flex-start;gap:12px;flex-direction:column}nav{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="brand" href="#home">RAJESH<span>.</span></a>
+  <nav><a href="#about">About</a><a href="#work">My Work</a><a href="#social">Social</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<section class="hero" id="home">
+  <div>
+    <div class="eyebrow">Personal Website</div>
+    <h1>Hi, I'm<br>Rajesh Kumar.</h1>
+    <p>Creator, learner and digital storyteller. I share ideas, life lessons and creative projects while building my journey online.</p>
+    <div class="actions"><a class="btn primary" href="#work">Explore my work</a><a class="btn" href="#social">Find me online</a></div>
+  </div>
+  <div class="avatar" aria-label="Rajesh Kumar initials">RK</div>
+</section>
+<section id="about">
+  <div class="eyebrow">A little about me</div><h2 class="section-title">About Rajesh</h2>
+  <p class="sub">A place to learn about my interests, ideas and creative journey.</p>
+  <div class="card"><p>I'm Rajesh Kumar. I'm interested in content creation, digital media, communication and learning new skills. This website is my home on the internet, bringing my work and official social profiles together in one place.</p></div>
+</section>
+<section id="work">
+  <div class="eyebrow">What I'm building</div><h2 class="section-title">My Work & Projects</h2>
+  <p class="sub">A few things that are part of my creative journey.</p>
+  <div class="grid">
+    <article class="card"><span class="pill">YouTube</span><h3>Motivation & Life Lessons</h3><p>Short-form content focused on meaningful thoughts, family, respect and everyday life lessons.</p></article>
+    <article class="card"><span class="pill">Writing</span><h3>The YouTube Code</h3><p>A creator-focused project about learning and understanding the world of YouTube.</p></article>
+    <article class="card"><span class="pill">Digital journey</span><h3>Learning & Creating</h3><p>Exploring digital tools, creative ideas and ways to build useful online projects.</p></article>
+  </div>
+</section>
+<section id="social">
+  <div class="eyebrow">Connect</div><h2 class="section-title">Find me online</h2>
+  <p class="sub">Add your official profile links below so visitors can reach the right accounts.</p>
+  <div class="socials">
+    <!-- Replace # with your real public profile URLs -->
+    <a href="#" aria-label="YouTube profile">YouTube ↗</a>
+    <a href="#" aria-label="Instagram profile">Instagram ↗</a>
+    <a href="#" aria-label="Facebook profile">Facebook ↗</a>
+  </div>
+  <p class="note">The social buttons are placeholders until you add your profile URLs.</p>
+</section>
+<section id="contact">
+  <div class="eyebrow">Say hello</div><h2 class="section-title">Contact</h2>
+  <div class="card"><p>For collaborations or genuine enquiries, connect through one of the official social profiles above. A public email address can be added here later if you want one displayed.</p></div>
+</section>
+</main>
+<footer><span>© <span id="year"></span> Rajesh Kumar</span><span>Made for the web, with care.</span></footer>
+</div>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
